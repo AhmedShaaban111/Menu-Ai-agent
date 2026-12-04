@@ -1,3 +1,13 @@
+## Builds
+
+This repo has three builds of the same voice ordering assistant:
+
+- [v1-Deepgram-en](https://github.com/AhmedShaaban111/Menu-Ai-agent/tree/v1-Deepgram-en) - English, streaming. Deepgram Nova-3 for speech-to-text over a WebSocket, Deepgram Aura for speech output.
+- [v1-ar](https://github.com/AhmedShaaban111/Menu-Ai-agent/tree/v1-ar) - Arabic. ElevenLabs Scribe for speech-to-text, ElevenLabs for speech output, Deepgram streaming with the Arabic model.
+- [v1](https://github.com/AhmedShaaban111/Menu-Ai-agent/tree/v1) - the first version: Groq Whisper with FFmpeg preprocessing and browser speech synthesis.
+
+All three share the same LangGraph ReAct agent, the same three tools (menu search over ChromaDB, order validator, category lookup) and the same FastAPI backend.
+
 # 🍽️ Menu AI Agent
 
 An AI-powered restaurant ordering assistant with voice support.
